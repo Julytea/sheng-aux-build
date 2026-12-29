@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remove-project name="android_bootable_recovery" />
+  <remove-project name="android_hardware_qcom_bootctrl" />
+  <project
+      name="NoobMaster233/android_bootable_recovery"
+      path="bootable/recovery"
+      remote="github"
+      revision="610555eb3535fa2d9df2e6091c0ee9f93dd169df"
+      clone-depth="1" />
+  <project
+      name="NoobMaster233/android_hardware_qcom_bootctrl"
+      path="hardware/qcom-caf/bootctrl"
+      remote="github"
+      revision="a359fdddf152642e6d23834058859ed4ecaabcf9"
+      clone-depth="1" />
+  <project
+      name="map220v/android_device_xiaomi_sheng"
+      path="device/xiaomi/sheng"
+      remote="github"
+      revision="a9a2994997fa3574b6e718561b5d1c884661b89e"
+      clone-depth="1" />
+</manifest>
